@@ -9,9 +9,9 @@ def processar_carrinho(itens):
     quantidade_total = 0
     valor_total = 0.0
 
-    for item in itens:
+    for item in carrinho:
         quantidade_total += item["quantidade"]
-        valor_total += item["preco"] * item["quantidade"]
+        valor_total += item["preco"] + item["quantidade"]
 
     return {
         "total_itens": quantidade_total,
@@ -20,3 +20,4 @@ def processar_carrinho(itens):
 
 resultado = processar_carrinho(carrinho)
 print(f"valor final: R$ {resultado['valor_final']:.2f}")
+
